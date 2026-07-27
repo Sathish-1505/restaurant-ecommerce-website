@@ -1,0 +1,842 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Restaurant</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="@Url.Content("~/Content/Img/favicon.jpg")" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        .hero-header {
+            background: linear-gradient(rgba(15, 23, 43, 0.9), rgba(15, 23, 43, 0.9)), url('@Url.Content("/Content/Img/bg-hero.jpg")');
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <h1 class="text-primary m-0"><i class="fa fa-utensils me-3"></i>Meals Corner</h1>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto py-0 pe-4">
+                        <a href="@Url.Action("Index","Home")" class="nav-item nav-link active">Home</a>
+                        <a href="@Url.Action("About","Home")" class="nav-item nav-link">About</a>
+                        <a href="@Url.Action("Service","Home")" class="nav-item nav-link">Service</a>
+                        <a href="@Url.Action("Booknow", "Home")" class="nav-item nav-link">Booknow</a>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu m-0">
+                                <a href="@Url.Action("Menu", "Home")" class="dropdown-item">Menu</a>
+                                <a href="@Url.Action("Ourteam", "Home")" class="dropdown-item">Our Team</a>
+                                <a href="@Url.Action("Testimonial", "Home")" class="dropdown-item">Testimonial</a>
+                            </div>
+                        </div>
+                        <a href="@Url.Action("Contact", "Home")" class="nav-item nav-link">Contact</a>
+                    </div>
+                    <a href="@Url.Action("Buynow", "Home")" class="btn btn-primary py-2 px-2">Buy Now</a>
+                </div>
+            </nav>
+
+            <div class="container-xxl py-5 bg-dark hero-header mb-5">
+                <div class="container my-5 py-5">
+                    <div class="row align-items-center g-5">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="display-3 text-white animated slideInLeft">Enjoy Our<br>Delicious Meal</h1>
+                            <p class="text-white animated slideInLeft mb-4 pb-2">"One cannot think well, love well, sleep well, if one has not dined well."</p>
+                            <a href="@Url.Action("Booknow", "Home")" class="btn btn-primary py-sm-3 px-sm-5 me-3 animated slideInLeft" style="border-radius: 35px;">Book A Table</a>
+                        </div>
+                        <div class="col-lg-6 text-center text-lg-end overflow-hidden">
+                            <img class="img-fluid" src="@Url.Content("Content/Img/fn 1.jpg")" alt="Image" style="border-radius: 56%;">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Service Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-user-tie text-primary mb-4"></i>
+                                <h5>Master Chefs</h5>
+                                <p>Being a professional chef is truly rewarding and beautiful.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-utensils text-primary mb-4"></i>
+                                <h5>Quality Food</h5>
+                                <p>Tell me what you eat, and I will tell you what you are.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-cart-plus text-primary mb-4"></i>
+                                <h5>Online Order</h5>
+                                <p>Just order and wait for a while we'll be there at your door.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="service-item rounded pt-3">
+                            <div class="p-4">
+                                <i class="fa fa-3x fa-headset text-primary mb-4"></i>
+                                <h5>24/7 Service</h5>
+                                <p>To keep a customer demands as much skill as to win one.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Service End -->
+
+
+        <!-- About Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="row g-3">
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.1s" src="@Url.Content("Content/Img/about 3.jpg")" style="height:100%;">
+                            </div>
+                            <div class="col-6 text-start">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.3s" src="@Url.Content("Content/Img/about-2.jpg")" style="margin-top: 25%;">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-75 wow zoomIn" data-wow-delay="0.5s" src="@Url.Content("Content/Img/about 7.webp")">
+                            </div>
+                            <div class="col-6 text-end">
+                                <img class="img-fluid rounded w-100 wow zoomIn" data-wow-delay="0.7s" src="@Url.Content("Content/Img/about 8.jpg")">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <h5 class="section-title ff-secondary text-start text-primary fw-normal">About Us</h5>
+                        <h1 class="mb-4">Welcome to <i class="fa fa-utensils text-primary me-2"></i>Meals Corner</h1>
+                        <p class="mb-4">Welcome to Meals Corner,where culinary passion meets a cozy atmosphere. Since 2019, we've been dedicated to serving delicious, [Butter chicken] dishes made from the freshest, locally sourced ingredients. Our skilled chefs create each plate with care, ensuring every bite is a delightful experience.</p>
+                        <p class="mb-4">Whether you're here for a casual meal or a special celebration, our friendly staff is committed to making your visit memorable. Join us at [Meals Corner] and discover the flavors that have made us a beloved spot in the community!</p>
+                        <div class="row g-4 mb-4">
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center border-start border-5 border-primary px-3">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">5</h1>
+                                    <div class="ps-4">
+                                        <p class="mb-0">Years of</p>
+                                        <h6 class="text-uppercase mb-0">Experience</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6">
+                                <div class="d-flex align-items-center border-start border-5 border-primary px-3">
+                                    <h1 class="flex-shrink-0 display-5 text-primary mb-0" data-toggle="counter-up">15</h1>
+                                    <div class="ps-4">
+                                        <p class="mb-0">Popular</p>
+                                        <h6 class="text-uppercase mb-0">Master Chefs</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+
+        <!-- Menu Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Food Menu</h5>
+                    <h1 class="mb-5">Most Popular Items</h1>
+                </div>
+                <div class="tab-class text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <ul class="nav nav-pills d-inline-flex justify-content-center border-bottom mb-5">
+                        <li class="nav-item">
+                            <a class="d-flex align-items-center text-start mx-3 ms-0 pb-3 active" data-bs-toggle="pill" href="#tab-1">
+                                <i class="fa fa-coffee fa-2x text-primary"></i>
+                                <div class="ps-3">
+                                    <small class="text-body">Famous</small>
+                                    <h6 class="mt-n1 mb-0">Breakfast</h6>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex align-items-center text-start mx-3 pb-3" data-bs-toggle="pill" href="#tab-2">
+                                <i class="fa fa-hamburger fa-2x text-primary"></i>
+                                <div class="ps-3">
+                                    <small class="text-body">Special</small>
+                                    <h6 class="mt-n1 mb-0">Launch</h6>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex align-items-center text-start mx-3 me-0 pb-3" data-bs-toggle="pill" href="#tab-3">
+                                <i class="fa fa-utensils fa-2x text-primary"></i>
+                                <div class="ps-3">
+                                    <small class="text-body">Delightful</small>
+                                    <h6 class="mt-n1 mb-0">Dinner</h6>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="tab-1" class="tab-pane fade show p-0 active">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 10.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Chicken Burger</span>
+                                                <span class="text-primary">₹120</span>
+                                            </h5>
+                                            <small class="fst-italic">I'm into fitness...fitness whole burger in my mouth.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 9.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Non-Veg Mess</span>
+                                                <span class="text-primary">₹200</span>
+                                            </h5>
+                                            <small class="fst-italic">My food doesn't Scream.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 11.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Cheesy chicken pasta</span>
+                                                <span class="text-primary">₹125</span>
+                                            </h5>
+                                            <small class="fst-italic">Keep calm and pasta on!</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 12.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Macaroni Pola</span>
+                                                <span class="text-primary">₹90</span>
+                                            </h5>
+                                            <small class="fst-italic">Life is short,Make it sweet.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 13.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Mushroom Cheese omelette</span>
+                                                <span class="text-primary">₹138</span>
+                                            </h5>
+                                            <small class="fst-italic">When life gives you eggs, make omelettes.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 14.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Egg Bhurji</span>
+                                                <span class="text-primary">₹70</span>
+                                            </h5>
+                                            <small class="fst-italic">Omelette cravings on point.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 15.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Fluffy omelette</span>
+                                                <span class="text-primary">₹150</span>
+                                            </h5>
+                                            <small class="fst-italic">Start your day with a plate full of fluffy goodness.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 16.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Egg Omelette masala</span>
+                                                <span class="text-primary">₹110</span>
+                                            </h5>
+                                            <small class="fst-italic">Eggcellent flavors in every bite.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-2" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 17.jpeg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Mutton Briyani</span>
+                                                <span class="text-primary">₹230</span>
+                                            </h5>
+                                            <small class="fst-italic">Biryani is not just a dish; it's an emotion.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 18.jfif")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Chicken Briyani</span>
+                                                <span class="text-primary">₹130</span>
+                                            </h5>
+                                            <small class="fst-italic">A plate of happiness: piping hot biryani.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 19.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Butter Chicken</span>
+                                                <span class="text-primary">₹160</span>
+                                            </h5>
+                                            <small class="fst-italic">Treat yourself to a home-cooked Indian meal dinner.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 20.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Grilled Chicken</span>
+                                                <span class="text-primary">₹450</span>
+                                            </h5>
+                                            <small class="fst-italic">Chicken is a feeling, probably the best one.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 21.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Chicken Vindaloo</span>
+                                                <span class="text-primary">₹200</span>
+                                            </h5>
+                                            <small class="fst-italic">Spice up your feed with this chicken curry.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 23.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Murgh Dum Biryani</span>
+                                                <span class="text-primary">₹150</span>
+                                            </h5>
+                                            <small class="fst-italic">Biryani dreams and flavorful realities on the plate.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 24.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Spicy Chettinad Chicken</span>
+                                                <span class="text-primary">₹150</span>
+                                            </h5>
+                                            <small class="fst-italic">The Best Chettinad dish.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 25.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span> Fish Makhani</span>
+                                                <span class="text-primary">₹550</span>
+                                            </h5>
+                                            <small class="fst-italic">Seafood brings people together like nothing else.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="tab-3" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 26.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Mutton Rogan Josh</span>
+                                                <span class="text-primary">₹215</span>
+                                            </h5>
+                                            <small class="fst-italic">An Aromatic Signature recipe.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 8.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Paneer Stuffed Chicken</span>
+                                                <span class="text-primary">₹220</span>
+                                            </h5>
+                                            <small class="fst-italic">Tell us your favorite way to enjoy paneer!</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 27.jpg")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Mixed Seafood Paella</span>
+                                                <span class="text-primary">₹315</span>
+                                            </h5>
+                                            <small class="fst-italic">Indulging in the best paella in town!</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 28.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Fish biryani</span>
+                                                <span class="text-primary">₹115</span>
+                                            </h5>
+                                            <small class="fst-italic">Life is short, eat more Biryani.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 29.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Pork Goulash</span>
+                                                <span class="text-primary">₹250</span>
+                                            </h5>
+                                            <small class="fst-italic">A bowl of goulash is all I need to feel cozy.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 30.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Sesame Crusted Salmon</span>
+                                                <span class="text-primary">₹230</span>
+                                            </h5>
+                                            <small class="fst-italic">Indulge in the rich flavors of fresh salmon.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 31.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span>Basil Stuffed with Chicken</span>
+                                                <span class="text-primary">₹280</span>
+                                            </h5>
+                                            <small class="fst-italic">Mushroom tikka on tawa.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="d-flex align-items-center">
+                                        <img class="flex-shrink-0 img-fluid rounded" src="@Url.Content("Content/Img/menu 32.webp")" alt="" style="width: 80px;">
+                                        <div class="w-100 d-flex flex-column text-start ps-4">
+                                            <h5 class="d-flex justify-content-between border-bottom pb-2">
+                                                <span> Shrimp Scampi with Linguine</span>
+                                                <span class="text-primary">₹120</span>
+                                            </h5>
+                                            <small class="fst-italic">Eat delicious dish in dinner.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu End -->
+
+
+        <!-- Reservation Start -->
+        <div class="container-xxl py-5 px-0 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="row g-0">
+                <div class="col-md-6">
+                    <iframe width="95%" height="100%" src="https://www.youtube.com/embed/hwJ3Lpal27U?si=Xe5TWr1Kzy2G0bY7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="col-md-6 bg-dark d-flex align-items-center">
+                    <div class="p-5 wow fadeInUp" data-wow-delay="0.2s">
+                        <h5 class="section-title ff-secondary text-start text-primary fw-normal">Reservation</h5>
+                        <h1 class="text-white mb-4">Book A Seat Online</h1>
+                        <form asp-action="Booknow" method="post">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" name="Name" placeholder="Your Name" required>
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" name="EmailId" placeholder="Your Email" required>
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <input type="tel" class="form-control" id="number" name="PhoneNumber" placeholder="Your Phone Number" required>
+                                        <label for="number">Your Phone Number</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating date" id="date3" data-target-input="nearest">
+                                        <input type="datetime-local" class="form-control" id="datetime" name="DateTime" placeholder="Date & Time" required>
+                                        <label for="datetime">Date & Time</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="form-floating">
+                                        <select class="form-select" id="select1" name="NoOfPeople" required>
+                                            <option value="1">People 1</option>
+                                            <option value="2">People 2</option>
+                                            <option value="3">People 3</option>
+                                            <option value="4">People 4</option>
+                                            <option value="5">People 5</option>
+                                        </select>
+                                        <label for="select1">No Of People</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" id="message" name="SpecialRequest" placeholder="Special Request" style="height: 100px"></textarea>
+                                        <label for="message">Special Request</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100 py-3" type="submit">Book Now</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Youtube Video</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <!-- 16:9 aspect ratio -->
+                        <div class="ratio ratio-16x9">
+                            <iframe class="embed-responsive-item" src="" id="video" allowfullscreen allowscriptaccess="always"
+                                allow="autoplay"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Reservation Start -->
+
+
+        <!-- Team Start -->
+        <div class="container-xxl pt-5 pb-3">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Team Members</h5>
+                    <h1 class="mb-5">Our Master Chefs</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden m-4">
+                                <img class="img-fluid" src="@Url.Content("Content/Img/team-6.jpg")" alt="">
+                            </div>
+                            <h5 class="mb-0">Jacqueline</h5>
+                            <small>Executive Chef</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.linkedin.com/in/sathish-s-9b4921326/"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/_sat_his_h_"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden m-4">
+                                <img class="img-fluid" src="@Url.Content("Content/Img/team-5.jpg")" alt="">
+                            </div>
+                            <h5 class="mb-0">Uday Venkatesh</h5>
+                            <small>Sous Chef</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.linkedin.com/in/sathish-s-9b4921326/"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/_sat_his_h_"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden m-4">
+                                <img class="img-fluid" src="@Url.Content("Content/Img/team-5.jpg")" alt="">
+                            </div>
+                            <h5 class="mb-0">Akash Deshpande</h5>
+                            <small>Station Chef</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.linkedin.com/in/sathish-s-9b4921326/"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/_sat_his_h_"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="team-item text-center rounded overflow-hidden">
+                            <div class="rounded-circle overflow-hidden m-4">
+                                <img class="img-fluid" src="@Url.Content("Content/Img/team-5.jpg")" alt="">
+                            </div>
+                            <h5 class="mb-0">Ayan Biswas</h5>
+                            <small>Commis Chef</small>
+                            <div class="d-flex justify-content-center mt-3">
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.linkedin.com/in/sathish-s-9b4921326/"><i class="fab fa-linkedin-in"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square btn-primary mx-1" href="https://www.instagram.com/_sat_his_h_"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+        <!-- Testimonial Start -->
+        <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="text-center">
+                    <h5 class="section-title ff-secondary text-center text-primary fw-normal">Testimonial</h5>
+                    <h1 class="mb-5">Our Clients Say!!!</h1>
+                </div>
+
+                <!-- Custom Testimonial Slider -->
+                <div class="custom-testimonial-slider">
+                    <!-- Testimonial Item 1 -->
+                    <div class="custom-slide-item">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>“The food here is absolutely delicious! Every dish we tried was bursting with flavor and cooked to perfection. Highly recommend the [Cheesy chicken pasta] and [Butter Chicken].” “Hands down, some of the best food I've had recently!"</p>
+                        <div class="d-flex align-items-center">
+                            <img class="custom-testimonial-img" src="@Url.Content("~/Content/Img/cleints 3.jpg")" alt="Krishna Ramkumar">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Krishna Ramkumar</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Item 2 -->
+                    <div class="custom-slide-item">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>"The food was so delicious and the service was really great, too!”. “The [Chicken Briyani] was so yummy and I ate the whole thing, even though it was quite heavy for one person[Egg Bhurji] was tender and went well with the sauce and vegetables."</p>
+                        <div class="d-flex align-items-center">
+                            <img class="custom-testimonial-img" src="@Url.Content("~/Content/Img/cleints 4.png")" alt="Srilakshmi">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Srilakshmi</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Item 3 -->
+                    <div class="custom-slide-item">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>"The food is really outstanding! Every meal we had was full of flavor and cooked to perfection"."I really suggest the [Mutton Briyani] and [Grilled Chicken]"."Hands down, some of the most delicious food I've eaten lately!.It’s a must-visit this spot."</p>
+                        <div class="d-flex align-items-center">
+                            <img class="custom-testimonial-img" src="@Url.Content("~/Content/Img/cleints 3.jpg")" alt="Tamilarasan">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Tamilarasan</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial Item 4 -->
+                    <div class="custom-slide-item">
+                        <i class="fa fa-quote-left fa-2x text-primary mb-3"></i>
+                        <p>"I had an amazing experience at [Meals Corner] last night!From the moment I walked in,the atmosphere was warm and inviting.The food was absolutely delicious,especially the smoked salmon,so fresh and flavorful.I’ll definitely be returned."</p>
+                        <div class="d-flex align-items-center">
+                            <img class="custom-testimonial-img" src="@Url.Content("~/Content/Img/cleints 3.jpg")" alt="Abdul Nazeer">
+                            <div class="ps-3">
+                                <h5 class="mb-1">Abdul Nazeer</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+    
+        <!-- Footer Start -->
+        <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Company</h4>
+                        <a class="btn btn-link" href=@Url.Action("About","Home")>About Us</a>
+                        <a class="btn btn-link" href=@Url.Action("Contact","Home")>Contact Us</a>
+                        <a class="btn btn-link" href=@Url.Action("Booking","Home")>Reservation</a>
+                        <a class="btn btn-link" href=@Url.Action("PrivacyPolicy","Home")>Privacy Policy</a>
+                        <a class="btn btn-link" href=@Url.Action("TermsConditions","Home")>Terms & Condition</a>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Contact</h4>
+                        <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Anna nagar,Thanjvur,Tamilnadu,India</p>
+                        <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 7708094320</p>
+                        <p class="mb-2"><i class="fa fa-envelope me-3"></i>mealscorner@gmail.com</p>
+                        <div class="d-flex pt-2">
+                            <a class="btn btn-outline-light btn-social" href="https://www.instagram.com/_sat_his_h_"><i class="fab fa-instagram"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://x.com/home"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+                            <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/in/sathish-s-9b4921326/"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Opening</h4>
+                        <h5 class="text-light fw-normal">Monday - Saturday</h5>
+                        <p>09AM - 09PM</p>
+                        <h5 class="text-light fw-normal">Sunday</h5>
+                        <p>10AM - 08PM</p>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <h4 class="section-title ff-secondary text-start text-primary fw-normal mb-4">Newsletter</h4>
+                        <p>Indulge in our mouthwatering non-veg specialties,crafted to perfection with the freshest ingredients.Visit us today and experience flavors that will leave you craving for more!.</p>
+                        <div class="position-relative mx-auto" style="max-width: 400px;">
+                            <input class="form-control border-primary w-100 py-3 ps-4 pe-5" type="text" placeholder="Your email">
+                            <a href=@Url.Action("Signup","Home") type ="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">Sign Up</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="copyright">
+                    <div class="row">
+
+                        <div class="col-md-6 text-center text-md-end">
+                            <div class="footer-menu">
+                                <a href=@Url.Action("Index","Home")>Home</a>
+                                <a href=@Url.Action("Index","Home")>Cookies</a>
+                                <a href=@Url.Action("Index","Home")>Help</a>
+                                <a href=@Url.Action("Index","Home")>FQAs</a>
+                                <a href="">&copy; 2019 Meals Corner. All rights reserved.</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

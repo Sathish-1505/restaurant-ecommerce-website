@@ -1,0 +1,16 @@
+# ASP.NET
+backend/bin/
+backend/obj/
+
+# Visual Studio
+.vs/
+*.user
+
+# VS Code
+.vscode/
+
+# Node
+frontend/node_modules/
+
+# Logs
+*.log

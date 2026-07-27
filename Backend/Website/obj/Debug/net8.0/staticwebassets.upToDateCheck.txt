@@ -1,0 +1,207 @@
+wwwroot\Content\Img\about 3.jpg
+wwwroot\Content\Img\about 7.webp
+wwwroot\Content\Img\about 8.jpg
+wwwroot\Content\Img\about-2.jpg
+wwwroot\Content\Img\assistant.jpg
+wwwroot\Content\Img\bg-hero.jpg
+wwwroot\Content\Img\cleints 3.jpg
+wwwroot\Content\Img\cleints 4.png
+wwwroot\Content\Img\favicon.jpg
+wwwroot\Content\Img\fn 1.jpg
+wwwroot\Content\Img\menu 10.jpg
+wwwroot\Content\Img\menu 11.webp
+wwwroot\Content\Img\menu 12.jpg
+wwwroot\Content\Img\menu 13.jpg
+wwwroot\Content\Img\menu 14.jpg
+wwwroot\Content\Img\menu 15.jpg
+wwwroot\Content\Img\menu 16.webp
+wwwroot\Content\Img\menu 17.jpeg
+wwwroot\Content\Img\menu 18.jfif
+wwwroot\Content\Img\menu 19.webp
+wwwroot\Content\Img\menu 20.jpg
+wwwroot\Content\Img\menu 21.webp
+wwwroot\Content\Img\menu 22.jpg
+wwwroot\Content\Img\menu 23.jpg
+wwwroot\Content\Img\menu 24.jpg
+wwwroot\Content\Img\menu 25.webp
+wwwroot\Content\Img\menu 26.jpg
+wwwroot\Content\Img\menu 27.jpg
+wwwroot\Content\Img\menu 28.webp
+wwwroot\Content\Img\menu 29.webp
+wwwroot\Content\Img\menu 30.webp
+wwwroot\Content\Img\menu 31.webp
+wwwroot\Content\Img\menu 32.webp
+wwwroot\Content\Img\menu 8.jpg
+wwwroot\Content\Img\menu 9.jpg
+wwwroot\Content\Img\team-5.jpg
+wwwroot\Content\Img\team-6.jpg
+wwwroot\css\bootstrap.min.css
+wwwroot\css\site.css
+wwwroot\css\style.css
+wwwroot\favicon.ico
+wwwroot\js\main.js
+wwwroot\js\site.js
+wwwroot\lib\animate\animate.css
+wwwroot\lib\animate\animate.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\counterup\counterup.min.css
+wwwroot\lib\easing\easing.js
+wwwroot\lib\easing\easing.min.css
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\owlcarousel\assets\ajax-loader.gif
+wwwroot\lib\owlcarousel\assets\owl.carousel.css
+wwwroot\lib\owlcarousel\assets\owl.carousel.min.css
+wwwroot\lib\owlcarousel\assets\owl.theme.default.css
+wwwroot\lib\owlcarousel\assets\owl.theme.default.min.css
+wwwroot\lib\owlcarousel\assets\owl.theme.green.css
+wwwroot\lib\owlcarousel\assets\owl.theme.green.min.css
+wwwroot\lib\owlcarousel\assets\owl.video.play.png
+wwwroot\lib\owlcarousel\owl.carosusel.min.js
+wwwroot\lib\owlcarousel\owl.carousel.js
+wwwroot\lib\scss\bootstrap.scss\_accordion.scss
+wwwroot\lib\scss\bootstrap.scss\_alert.scss
+wwwroot\lib\scss\bootstrap.scss\_badge.scss
+wwwroot\lib\scss\bootstrap.scss\_breadcrumb.scss
+wwwroot\lib\scss\bootstrap.scss\_button-group.scss
+wwwroot\lib\scss\bootstrap.scss\_buttons.scss
+wwwroot\lib\scss\bootstrap.scss\_card.scss
+wwwroot\lib\scss\bootstrap.scss\_carousel.scss
+wwwroot\lib\scss\bootstrap.scss\_close.scss
+wwwroot\lib\scss\bootstrap.scss\_containers.scss
+wwwroot\lib\scss\bootstrap.scss\_dropdown.scss
+wwwroot\lib\scss\bootstrap.scss\_forms.scss
+wwwroot\lib\scss\bootstrap.scss\_functions.scss
+wwwroot\lib\scss\bootstrap.scss\_grid.scss
+wwwroot\lib\scss\bootstrap.scss\_helpers.scss
+wwwroot\lib\scss\bootstrap.scss\_images.scss
+wwwroot\lib\scss\bootstrap.scss\_list-group.scss
+wwwroot\lib\scss\bootstrap.scss\_mixins.scss
+wwwroot\lib\scss\bootstrap.scss\_modal.scss
+wwwroot\lib\scss\bootstrap.scss\_nav.scss
+wwwroot\lib\scss\bootstrap.scss\_navbar.scss
+wwwroot\lib\scss\bootstrap.scss\_offcanvas.scss
+wwwroot\lib\scss\bootstrap.scss\_pagination.scss
+wwwroot\lib\scss\bootstrap.scss\_popover.scss
+wwwroot\lib\scss\bootstrap.scss\_progress.scss
+wwwroot\lib\scss\bootstrap.scss\_reboot.scss
+wwwroot\lib\scss\bootstrap.scss\_root.scss
+wwwroot\lib\scss\bootstrap.scss\_spinners.scss
+wwwroot\lib\scss\bootstrap.scss\_tables.scss
+wwwroot\lib\scss\bootstrap.scss\_toasts.scss
+wwwroot\lib\scss\bootstrap.scss\_tooltip.scss
+wwwroot\lib\scss\bootstrap.scss\_transitions.scss
+wwwroot\lib\scss\bootstrap.scss\_type.scss
+wwwroot\lib\scss\bootstrap.scss\_utilities.scss
+wwwroot\lib\scss\bootstrap.scss\_variables.scss
+wwwroot\lib\scss\bootstrap.scss\bootstrap.scss
+wwwroot\lib\scss\bootstrap.scss\bootstrap-grid.scss
+wwwroot\lib\scss\bootstrap.scss\bootstrap-reboot.scss
+wwwroot\lib\scss\bootstrap.scss\bootstrap-utilities.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_floating-lables.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_form-check.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_form-control.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_form-range.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_form-select.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_form-text.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_input-group.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_labels.scss
+wwwroot\lib\scss\bootstrap.scss\forms\_validation.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_clearfix.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_colored-links.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_position.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_ratio.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_stretched-links.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_text-truncation.scss
+wwwroot\lib\scss\bootstrap.scss\heleprs\_visually-hidden.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_alert.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_border-radius.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_box-shadow.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_breakpoints.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_buttons.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_caret.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_clearfix.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_color-scheme.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_container.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_deprecate.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_forms.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_gradients.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_grid.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_image.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_list-group.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_lists.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_pagination.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_reset-text.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_resize.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_table-varients.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_text-truncate.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_transition.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_utilities.scss
+wwwroot\lib\scss\bootstrap.scss\mixins\_visually-hidden.scss
+wwwroot\lib\scss\bootstrap.scss\utilities\_api.scss
+wwwroot\lib\scss\bootstrap.scss\vendor\_rfs.scss
+wwwroot\lib\scss\bootstraps.scss
+wwwroot\lib\tempusdominus\css\tempusdominus-bootstrap-4.css
+wwwroot\lib\tempusdominus\css\tempusdominus-bootstrap-4.min.css
+wwwroot\lib\tempusdominus\js\moment.min.js
+wwwroot\lib\tempusdominus\js\moment-timezone.min.js
+wwwroot\lib\tempusdominus\js\tempusdominus-bootstrap-4.js
+wwwroot\lib\tempusdominus\js\tempusdominus-bootstrap-4.min.js
+wwwroot\lib\waypoints\links.php
+wwwroot\lib\waypoints\waypoints.min.js
+wwwroot\lib\wow\wow.js
+wwwroot\lib\wow\wow.min.js
